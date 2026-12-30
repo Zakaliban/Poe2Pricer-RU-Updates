@@ -8,6 +8,8 @@
 
 ## Откат
 
+Для возврата с 8.6.4 на 8.6.3 отключите проверку обновлений, полностью завершите программу и запустите [пакет версии 8.6.3](https://raw.githubusercontent.com/Zakaliban/Poe2Pricer-RU-Updates/main/Poe2Pricer-RU-Update-8.6.3.exe). SHA-256 8.6.3: `785f2367bb0417500d435e3e5fede5123ae4b61c1d9536e239b5d3fe64d5b6e0`.
+
 Для возврата с 8.6.3 на 8.6.2 отключите проверку обновлений, полностью завершите программу и запустите [пакет версии 8.6.2](https://raw.githubusercontent.com/Zakaliban/Poe2Pricer-RU-Updates/main/Poe2Pricer-RU-Update-8.6.2.exe). SHA-256 8.6.2: `4de4ab243b588957f488e19736f26c07c0bbfec7e50f6325fec2d0a2edb49c50`.
 
 Для возврата с 8.6.2 на 8.6.1 отключите проверку обновлений, полностью завершите программу и запустите [пакет версии 8.6.1](https://raw.githubusercontent.com/Zakaliban/Poe2Pricer-RU-Updates/main/Poe2Pricer-RU-Update-8.6.1.exe). SHA-256 8.6.1: `f0fc0ced7e9f19853ac28abfbcd23073f56e133e711bf0a45e5c539af283d182`.
